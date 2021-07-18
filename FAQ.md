@@ -4,6 +4,8 @@ Kodadot is an NFT Platform that is community-driven, running on a low carbon foo
 
 Kusama is a pre-production environment for the Polkadot network. "They share the same underlying architecture: a multichain, heterogeneously-sharded design based on "[Nominated Proof of Stake (NPoS)](https://wiki.polkadot.network/docs/learn-consensus)" Consensus. 
 
+$KSM is the coin used for interacting the Kusama network.
+
 Since it's a sandbox for early projects who likes to move fast and break things on the Polkadot ecosystem, Expect Chaos.
 
 ***
@@ -40,4 +42,24 @@ For fiat onramps on the Kusama and the wider Polkadot ecosystem, you can use the
 * Kraken - https://kraken.com
 
 **Korea**
-* Bithumb - htts://bithumb.com (Please check if this is working on your end)
+* Bithumb - https://bithumb.com (Please check if this is working on your end)
+
+***
+
+### What can we mint on the Kodadot platform?
+You can mint
+
+***
+
+### Where do you store the files?
+
+***
+
+### How much $KSM do I need to mint on Kodadot?
+
+The existential deposit as of this writing is 0.0002 $KSM but maintain 0.1 $KSM in your wallet just to be sure.
+
+***
+
+
+
