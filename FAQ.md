@@ -32,12 +32,12 @@ Remember to write down your 12-word mnemonic seed for safekeeping.
 
 For fiat onramps on the Kusama and the wider Polkadot ecosystem, you can use the Centralized Exchanges listed below:
 **Global**
-Binance - https://www.binance.com/en/trade/KSM_USDT
-Bitfinex - https://bitfinex.com
-Huobi - https://huobi.com
+* Binance - https://www.binance.com/en/trade/KSM_USDT
+* Bitfinex - https://bitfinex.com
+* Huobi - https://huobi.com
 
 **North America**
-Kraken - https://kraken.com
+* Kraken - https://kraken.com
 
 **Korea**
-Bithumb - htts://bithumb.com (Please check if this is working on your end)
+* Bithumb - htts://bithumb.com (Please check if this is working on your end)
