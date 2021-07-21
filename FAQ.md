@@ -37,6 +37,7 @@ For fiat onramps on the Kusama and the wider Polkadot ecosystem, you can use the
 * Binance - https://www.binance.com/en/trade/KSM_USDT
 * Bitfinex - https://bitfinex.com
 * Huobi - https://huobi.com
+* Okex - https://www.okex.com/
 
 **North America**
 * Kraken - https://kraken.com
@@ -47,11 +48,24 @@ For fiat onramps on the Kusama and the wider Polkadot ecosystem, you can use the
 ***
 
 ### What can we mint on the Kodadot platform?
-You can mint
+You can mint practically anything, from 
+static photos: .jpg, .png, .svg, .tiff, .bmp
+moving pictures: .gif
+video: .mp4, .webp
+audio: .mp3, .flac
+3D files: .glb
+web text/data: .json
+
+All minted files will observe the Code of Conduct and all NSFW files should be classified NSFW when minting.
+
+If there's possible copy-minting, or infringement, you can tag us in our official channels or report it at: https://discord.gg/4369a63Bar
 
 ***
 
 ### Where do you store the files?
+File storage is hosted on the IPFS (Interplanetary File System) network.
+More on this at: https://ipfs.io/
+
 
 ***
 
@@ -61,5 +75,6 @@ The existential deposit as of this writing is 0.0002 $KSM but maintain 0.1 $KSM 
 
 ***
 
+You can find all our official links here: https://linktr.ee/kodadot
 
-
+Let us know how we can improve more on our feedback.
