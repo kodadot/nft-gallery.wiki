@@ -33,6 +33,8 @@ You will need this for querying and hosting your NFT assets onchain.
 Remember to write down your 12-word mnemonic seed for safekeeping.
 
 For fiat onramps on the Kusama and the wider Polkadot ecosystem, you can use the Centralized Exchanges listed below:
+https://www.coingecko.com/en/coins/kusama#markets
+
 **Global**
 * Binance - https://www.binance.com/en/trade/KSM_USDT
 * Bitfinex - https://bitfinex.com
@@ -44,6 +46,8 @@ For fiat onramps on the Kusama and the wider Polkadot ecosystem, you can use the
 
 **Korea**
 * Bithumb - https://bithumb.com (Please check if this is working on your end)
+
+For simple trades, try: [https://simpleswap.io/](https://simpleswap.io/?ref=6cc6e0c538ad)
 
 ***
 
