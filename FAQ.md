@@ -49,14 +49,14 @@ For fiat onramps on the Kusama and the wider Polkadot ecosystem, you can use the
 
 ### What can we mint on the Kodadot platform?
 You can mint practically anything, from 
-static photos: .jpg, .png, .svg, .tiff, .bmp
-moving pictures: .gif
-video: .mp4, .webp
-audio: .mp3, .flac
-3D files: .glb
-web text/data: .json
+* static photos: .jpg, .png, .svg, .tiff, .bmp
+* moving pictures: .gif
+* video: .mp4, .webp
+* audio: .mp3, .flac
+* 3D files: .glb
+* web text/data: .json
 
-All minted files will observe the Code of Conduct and all NSFW files should be classified NSFW when minting.
+All minted files will observe the Code of Conduct and all NSFW (Not Safe For Work) files should be classified NSFW when minting.
 
 If there's possible copy-minting, or infringement, you can tag us in our official channels or report it at: https://discord.gg/4369a63Bar
 
