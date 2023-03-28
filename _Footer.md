@@ -1,4 +1,4 @@
-# Welcome to KodaDot NFT Marketplace!
+# About
 
 KodaDot is a user-friendly NFT marketplace built on Kusama network.
 
