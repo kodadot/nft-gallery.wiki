@@ -18,3 +18,9 @@ We treasure the principles of inclusivity, collaboration, constructive feedback,
 Embracing the open-source philosophy, KodaDot's development system is purposefully unrestricted, inviting contributions from all corners of the community. We eliminate the notion of "behind-the-scenes" activity, giving everyone an equal opportunity to share their ideas and collaborate with our developers.
 
 Further down the road, KodaDot aspires to minimize its carbon footprint while actively supporting carbon negative initiatives, promoting global afforestation efforts. Presently, our focus lies on operating through the low-carbon Kusama network and collaborating with Offsetra, a project that enables us to offset our average annual emissions.
+
+---
+
+**KodaDot** \
+[Website](https://www.example.com) · [Twitter](https://twitter.com/example) · [Instagram](https://www.instagram.com/example) \
+[YouTube](https://www.youtube.com/user/example) · [Discord](https://discord.gg/example) · [Telegram](https://t.me/example)
