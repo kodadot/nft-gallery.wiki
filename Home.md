@@ -1,1 +1,1 @@
-Welcome to the nft-gallery wiki!
+# Welcome KodaDot NFT gallery Wiki!
