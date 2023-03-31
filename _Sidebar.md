@@ -1,5 +1,5 @@
 ### **KodaDot**
-- [Website](https://kodadot.xyz/) 
+- [Launch app](https://kodadot.xyz/) 
 - [Twitter](https://twitter.com/KodaDot) 
 - [Instagram](https://www.instagram.com/kodadot.xyz/) 
 - [YouTube](https://www.youtube.com/channel/UCEULduld5NrqOL49k1KVjoA) 
