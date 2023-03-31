@@ -5,7 +5,7 @@
 KodaDot is a user-friendly NFT marketplace built on Kusama network.
 
 
-| [![How to mint on Basilisk](imageURL1 "Discover Art")](linkURL1) | [![Tutorial 3](imageURL2, "Create Art")](linkURL2) |
+| [![How to mint on Basilisk](imageURL1 "Discover Art")](https://ibb.co/yN5J2Q4) | [![Tutorial 3](imageURL2, "Create Art")](linkURL2) |
 |:-----------------------------------------------------:|:---------------------------------------------------:|
 | [![Tutorial 2](imageURL3, "Marketplace Guide")](linkURL3) | [![Tutorial 4](imageURL4, "FAQ")](linkURL4) |
 
