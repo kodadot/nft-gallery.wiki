@@ -1,11 +1,17 @@
 
 ### **KodaDot**
-[![Website](https://kodadot.xyz/images/website-icon.png "Website")](https://kodadot.xyz/) · 
-[![Twitter](https://kodadot.xyz/images/twitter-icon.png "Twitter")](https://twitter.com/KodaDot) · 
-[![Instagram](https://kodadot.xyz/images/instagram-icon.png "Instagram")](https://www.instagram.com/kodadot.xyz/) \
-[![YouTube](https://kodadot.xyz/images/youtube-icon.png "YouTube")](https://www.youtube.com/channel/UCEULduld5NrqOL49k1KVjoA) · 
-[![Discord](https://kodadot.xyz/images/discord-icon.png "Discord")](https://discord.com/invite/PxEyQhW4NK) · 
-[![Telegram](https://kodadot.xyz/images/telegram-icon.png "Telegram")](https://t.me/kodadot_eco) \
-[![Reddit](https://kodadot.xyz/images/reddit-icon.png "Reddit")](https://www.reddit.com/r/KodaDot/) · 
-[![Medium](https://kodadot.xyz/images/medium-icon.png "Medium")](https://medium.com/kodadot) · 
-[![Substack](https://kodadot.xyz/images/substack-icon.png "Substack")](https://kodadot.substack.com/)
+
+
+[<img src="https://i.ibb.co/K57HnrK/youtube-logo.png" alt="Website" width="24"/>](https://kodadot.xyz/)
+ · 
+[<img src="https://cdn3.iconfinder.com/data/icons/2018-social-media-logotypes/1000/2018_social_media_popular_app_logo_twitter-128.png" alt="Twitter" width="24"/>](https://twitter.com/KodaDot) · 
+[<img src="https://cdn3.iconfinder.com/data/icons/2018-social-media-logotypes/1000/2018_social_media_popular_app_logo_instagram-128.png" alt="Instagram" width="24"/>](https://www.instagram.com/kodadot.xyz/) \
+[<img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/youtube-128.png" alt="YouTube" width="24"/>](https://www.youtube.com/channel/UCEULduld5NrqOL49k1KVjoA) · 
+[<img src="https://cdn4.iconfinder.com/data/icons/social-media-logos-6/512/71-github-128.png" alt="Discord" width="24"/>](https://discord.com/invite/PxEyQhW4NK) · 
+[<img src="https://cdn3.iconfinder.com/data/icons/social-icons-33/512/Telegram-128.png" alt="Telegram" width="24"/>](https://t.me/kodadot_eco) \
+[<img src="https://cdn2.iconfinder.com/data/icons/social-media-flat-7/64/Social-media_Reddit-128.png" alt="Reddit" width="24"/>](https://www.reddit.com/r/KodaDot/) · 
+[<img src="https://cdn4.iconfinder.com/data/icons/social-media-circle-7/512/Medium_circle-128.png" alt="Medium" width="24"/>](https://medium.com/kodadot)
+
+
+
+
