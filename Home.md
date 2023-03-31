@@ -1,5 +1,9 @@
 # Welcome KodaDot NFT gallery Wiki!
 
+<img src="https://user-images.githubusercontent.com/92786519/229119238-cd38bdba-8d7b-42a2-9e02-9e8240165b46.png" alt="youtube banner" width="50%"/>
+
+
+
 ## About
 
 KodaDot is a user-friendly NFT marketplace built on Kusama network.
