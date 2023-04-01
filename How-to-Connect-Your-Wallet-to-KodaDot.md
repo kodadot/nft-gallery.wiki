@@ -5,7 +5,7 @@
 *Requirements:*
 - A compatible wallet ([Enkrypt](https://www.enkrypt.com/), [Talisman](https://www.talisman.xyz/), [Subwallet](https://subwallet.app/), or [Clover wallet](https://clv.org/))
 - An internet connection
-- A valid wallet address containing funds (at least 0.1 KSM or DOT)
+- A valid wallet address containing funds (at least 0.1 KSM)
 - Top-up your wallet (Optional): If you need assistance with topping up your wallet, fill out [this form](insert-form-link-here) and let us know on the [KodaDot Discord server](insert-discord-invite-link-here). Our helpful community members will assist you in topping up your wallet.
 
 ## [**Watch Video Tutorial**](https://youtu.be/Vw7owxvwfSg)
