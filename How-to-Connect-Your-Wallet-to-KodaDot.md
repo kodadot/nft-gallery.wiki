@@ -3,7 +3,7 @@
 **KodaDot** is a next-generation NFT platform that serves as a gateway to the Polkadot and Kusama ecosystems, allowing users to create, buy, and sell their non-fungible tokens (NFTs). In this tutorial, we will show you how to connect your wallet to KodaDot, enabling seamless interaction with the platform. Follow the step-by-step instructions below:
 
 *Requirements:*
-- A compatible wallet (Fearless, Polkawallet, MathWallet, or other)
+- A compatible wallet (Talisman, Subwallet, Clover wallet, or other)
 - An internet connection
 - A valid wallet address containing funds (at least 1 KSM or DOT)
 
