@@ -1,4 +1,4 @@
-# How to Connect Your Wallet to KodaDot
+# How to connect with your wallet to KodaDot
 
 **KodaDot** is an innovative platform that brings access to the Polkadot and Kusama ecosystems, enabling users to interact with non-fungible tokens (NFTs) seamlessly. This tutorial will guide you through connecting your wallet to KodaDot, allowing you to create, buy, and sell NFTs. Just follow these step-by-step instructions:
 
@@ -8,7 +8,11 @@
 - A valid wallet address containing funds (at least 0.1 KSM or DOT)
 - Top-up your wallet (Optional): If you need assistance with topping up your wallet, fill out [this form](insert-form-link-here) and let us know on the [KodaDot Discord server](insert-discord-invite-link-here). Our helpful community members will assist you in topping up your wallet.
 
-__Video tutorial__
+## [**Watch Video Tutorial**](https://youtu.be/Vw7owxvwfSg)
+
+
+
+
 
 ## Step 1: Visit the KodaDot landing page
 
