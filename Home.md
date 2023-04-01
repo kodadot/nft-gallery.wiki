@@ -3,7 +3,6 @@
 <img src="https://user-images.githubusercontent.com/92786519/229119238-cd38bdba-8d7b-42a2-9e02-9e8240165b46.png" alt="youtube banner" width="50%"/>
 
 
-
 ## About
 
 KodaDot is a user-friendly NFT marketplace built on Kusama network.
@@ -11,7 +10,7 @@ KodaDot is a user-friendly NFT marketplace built on Kusama network.
 ### Tutorials
 
 
-| [<img src="https://i.ibb.co/K57HnrK/youtube-logo.png" alt="How to mint on Basilisk" width="150"/>](https://github.com/kodadot/nft-gallery/wiki/Basilisk-tutorial) | [<img src="imageURL2" alt="Tutorial 3" width="150"/>](linkURL2) |
+| [<img src="https://user-images.githubusercontent.com/92786519/229285411-f5e88862-108e-47ba-b092-10aeb59711d6.png" alt="How to mint on Basilisk" width="150"/>](https://github.com/kodadot/nft-gallery/wiki/Basilisk-tutorial) | [<img src="imageURL2" alt="Tutorial 3" width="150"/>](linkURL2) |
 |:-----------------------------------------------------:|:---------------------------------------------------:|
 | [<img src="imageURL3" alt="Tutorial 2" width="150"/>](linkURL3) | [<img src="https://i.ibb.co/K57HnrK/youtube-logo.png" alt="Tutorial 4" width="150"/>](https://github.com/kodadot/nft-gallery/wiki/Basilisk-tutorial) |
 
