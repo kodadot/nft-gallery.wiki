@@ -7,3 +7,5 @@
 [<img src="https://cdn3.iconfinder.com/data/icons/social-icons-33/512/Telegram-128.png" alt="Telegram" width="24"/>](https://t.me/kodadot_eco) &nbsp; &nbsp; &nbsp; &nbsp;
 [<img src="https://cdn2.iconfinder.com/data/icons/social-media-flat-7/64/Social-media_Reddit-128.png" alt="Reddit" width="24"/>](https://www.reddit.com/r/KodaDot/) &nbsp; &nbsp; &nbsp; &nbsp;
 [<img src="https://cdn4.iconfinder.com/data/icons/social-media-2210/24/Medium-128.png" alt="Medium" width="24"/>](https://medium.com/kodadot)
+[Substack](https://kodadot.substack.com/)  
+[Shop](https://shop.kodadot.xyz/)
