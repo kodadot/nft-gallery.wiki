@@ -79,7 +79,12 @@ Click on CREATE - CREATIVE.
 
 ![Screenshot 2023-04-11 at 13 29 13](https://user-images.githubusercontent.com/104380776/231152904-8fed0893-9ef1-4d7c-af51-089bedd6db5a.jpg)
 
-Upload your NFT a wait for a moment. Our smart AI will try to do the work for you. 🤖
+## Step 2: Upload your NFT a wait for a moment. 
+Our smart AI will try to do the work for you. 🤖
+![Screenshot 2023-04-11 at 14 13 23](https://user-images.githubusercontent.com/104380776/231159314-49458fae-f2d8-4eaa-b8c0-cd761af873e9.jpg)
+
+## Step 3: Finish your NFT(s)
+Select **Edition**: How many pieces of the same NFT do you want to add? Create your NFT(s).
 
 # Fees
 
