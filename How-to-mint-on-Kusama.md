@@ -36,7 +36,7 @@ It will first ask you to select a collection. Choose which collection you want t
 
 ![Screenshot 2023-04-11 at 13 36 43](https://user-images.githubusercontent.com/104380776/231152540-f5a62a93-6e10-47be-a6f5-487a3e7366c1.jpg)
 
-## Step 3: Add NFT details
+## Step 4: Add NFT details
 
 Upload your NFT, and choose a name, description, and other details:
 - **Edition**: how many pieces of the same NFT do you want to add? 
