@@ -17,7 +17,7 @@ On the top left corner, click on Create. You will get three options:
 
 <img width="1434" alt="Screenshot 2023-04-11 at 13 18 21" src="https://user-images.githubusercontent.com/104380776/231146922-60e06203-05a7-4748-b3b6-d271e28ecaaa.png">
 
-#[Classic](https://kodadot.xyz/rmrk/create/) minting
+# [Classic](https://kodadot.xyz/rmrk/create/) minting
 
 ## Step 1: Create your collection
 Click on Classic. It will redirect you to create a new collection. If you want to create a new one: Choose the logo/title picture of the collection, name, short name (symbol), and description. You can also limit the max number of NFTs in your collection - just toggle off the button Unlimited items in your collection.
