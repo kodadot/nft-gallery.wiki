@@ -10,65 +10,67 @@ Besides the ability to mint (collections of) NFTs and place them for sale with v
 Of course, you need to have a wallet first. My favorite is [Talisman](https://www.talisman.xyz/), but you can use other supported wallets ([Subwallet](https://subwallet.app/), [Nova wallet](https://novawallet.io/), [Polkadot.js](https://polkadot.js.org/)…). 
 
 **For Talisman**: [Download the app](https://docs.talisman.xyz/talisman/navigating-the-paraverse/account-management/download-the-extension), [create a wallet](https://docs.talisman.xyz/talisman/navigating-the-paraverse/account-management/create-a-talisman-wallet), and add your funds (Kusama — KSM).
-## Bridging
-Having KSM in your wallet does not mean you can start right away. You need to bridge your Kusama into the Basilisk chain. You can do so using XCM — Kusama's cross-messaging protocol. The three most used options are:
 
-- Using KodaDot’s [Teleport Bridge](https://kodadot.xyz/teleport-bridge) (easiest)
-- The official Basilisk [website](https://app.basilisk.cloud/#/cross-chain)
-- Or [Karura](https://docs.bsx.fi/howto_bridge)
 
-In this step, you will just move your Kusama to the Basilisk chain (your Kusama will be on your BSX address).
+# How to mint on Basilisk?
+Bridge your Kusama first. 
 
-KodaDot’s [Teleport Bridge](https://kodadot.xyz/teleport-bridge) - Go [KodaDot's](https://kodadot.xyz/) top right corner click on the circle and select Teleport Bridge. We want to teleport From Kusama → To Basilisk. Select how much KSM you want to bridge. Click on Send and confirm your transaction. It also works backward if you want to move your funds back to Kusama. 
+## Step 1: Visit the KodaDot landing page 
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b64336f5-3873-4537-995d-0cb6a45c863b_2824x1060.png)
-Congratulations, you successfully bridged your KSM, and it's time to mint!
+Go to [KodaDot](https://kodadot.xyz/). First, you need to connect your wallet, choose the [Basilisk](https://kodadot.xyz/bsx/) network, and you can start. Cross-chain capabilities are coming soon. This step will not be needed anymore in the future.
 
-Getting Basilisk tokens (optional)
-BSX tokens are not needed to mint or buy NFTs on [KodaDot](https://kodadot.xyz/). But if you are still interested in owning some, read on. You will need KSM (bridged). Go to the [basilisk](https://app.basilisk.cloud/#/trade) app and on the top left corner click on Trade. Here you can only trade bridged KSM for BSX tokens (and a few other options). If you did not bridge your KSM before, you could not use the basilisk app for this.
-![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0335deb5-8b97-4d5b-ba29-efeedb221970_1022x998.png)
-
-It’s possible to buy/trade BSX tokens on exchanges like [Kraken](https://www.kraken.com/) using other cryptocurrencies or fiat assets. In this case, don’t forget to send it to your Polkadot wallet. Don’t forget to [change minting fees](https://kodadot.xyz/bsx/assets) to BSX if you haven’t bridged your KSM.
-
-But as we mentioned before, if you are using KSM (bridged), you don’t need BSX to mint/buy NFTs on [KodaDot](https://kodadot.xyz/) at all!
-
-## How to mint on Basilisk?
-Go to [KodaDot](https://kodadot.xyz/). First, you need to connect your wallet, choose the [Basilisk](https://kodadot.xyz/bsx/) network, and you can start.
 ![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76edd526-ad8d-4e27-b2e7-3383e6883b32_2852x746.png)
 
-Cross-chain capabilities are coming soon. This step will not be needed anymore in the future.
-At this point, you should be able to see your bridged KSM in your wallet.
+## Step 2: Check your balance
+
+At this point, you should be able to see your bridged KSM in your wallet. Don’t panic if you don’t see the rest of your KSM (non-bridged). Here you can see only assets that are on the Basilisk chain (BSX tokens and brDon't KSM).
 
 ![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6325fc3-69b2-46f6-bc1c-df853eeb67b8_2832x922.png)
 
-Don’t panic if you don’t see the rest of your KSM (non-bridged). Here you can see only assets that are on the Basilisk chain (BSX tokens and bridged KSM).
-[Open Assets](https://kodadot.xyz/bsx/assets) and double-check if your minting fees are set for KSM. If you have BSX tokens and not KSM, set BSX as your minting fee.
+## Step 3: Select your fee
 
-### Minting
+[Open Assets](https://kodadot.xyz/bsx/assets) in your profile and choose your minting fees. If you have bridges KSM you should select KSM as your fee. If you have BSX tokens and not KSM, set BSX as your minting fee. Confirm transaction.
+
+![Screenshot 2023-04-11 at 11 22 54](https://user-images.githubusercontent.com/104380776/231116079-488c783e-eebe-412c-bf8b-dd044e5bfa46.jpg)
+
+# Minting
+## Step 1: Create
 Go to [Create](https://kodadot.xyz/bsx/create) - Classic and start creating your NFT
+
 ![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0fb6fcb8-c8f7-410a-a98f-cf6c6484da3f_2824x886.png)
 
-On the top, you can switch between Collection and NFT. In case you have already created a collection click on NFT to add NFTs to your collection.
+## Step 2: Choose between Collection or NFT
 
-To create your collection add a title picture/gif, and write a name and description.
-![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0331b0c6-3619-4738-9200-a8696c30a165_1446x1636.png)
-Click on Create Collection, confirm your transaction, and wait a moment. You will be redirected to add NFT to your collection:
+On the top, you can switch between Collection and NFT. To add NFTs to your existing collection. Click on NFT.  
+
+![Screenshot 2023-04-11 at 10 15 14](https://user-images.githubusercontent.com/104380776/231121935-15419ebf-1653-407e-b530-c375f3f87c83.jpg)
+
+## Step 3: Create Collection
+To create your collection upload a picture that will be your title picture for collection. Add a name and description.
+
+![Screenshot 2023-04-11 at 11 27 13](https://user-images.githubusercontent.com/104380776/231117173-db581fe4-2481-4e83-90e5-d3f6418de287.jpg)
+
+Click on Create Collection, confirm your transaction, and wait a moment. 
+
+## Step 4: Add NFTs in your collection
+
+You will be redirected to add NFT to your collection. Click on Collection to choose the one you want to add NFTs into. If you cannot see your freshly created collection, wait a minute and refresh your page!
+
+![Screenshot 2023-04-11 at 10 16 14](https://user-images.githubusercontent.com/104380776/231117888-916b6619-54f8-40f6-a66b-25d92ebbbf5c.jpg)
 
 
-Click on Collection to choose the one you want to add NFTs into. If you cannot see your freshly created collection, wait a few minutes and refresh your page!!!
-![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd72968bd-a1db-4977-98ca-c61f641c1810_1544x440.png)
+## Step 5: Add details of your NFT
 
-To add your NFT fill in the details:
+Upload your NFT and fill out all details as name, description and other:
+- **Explicit content**: is your NFT not safe for work?
+- **List NFT for sale**: if you want to set the price later, leave this off. If you want to put it for sale, toggle on this option and select price.
+- **Add KodaForest attribute to NFT**: you will pay an extra fee of 1 USD that will go to [RMTerra](https://twitter.com/RmterraO) to help fulfill our carbon-neutral [goals](https://kodadot.xyz/carbonless).
+- **On-chain attributes**: You can add any off-chain attributes to your NFTs. You create your
+- **Royalty**: A percentage of all sales will go to you as a creator (or other selected) wallet.
 
-- Explicit content - is your NFT not safe for work?
+![Screenshot 2023-04-11 at 11 36 45](https://user-images.githubusercontent.com/104380776/231120594-27451798-c0d2-45fa-8c39-c49e7ceb5aaf.jpg)
 
-- List NFT for sale - if you want to set the price later, you can leave this off.
 
-- Add KodaForest attribute to NFT - you will pay an extra fee of 1 USD that will go to [RMTerra](https://twitter.com/RmterraO) to help fulfill our carbon-neutral [goals](https://kodadot.xyz/carbonless).
+## Step 6: Click to create NFTs! 
 
-- On-chain attributes - You can add any off-chain attributes to your NFTs.
-
-- Royalty - A percentage of all sales will go to your creator (or other selected) wallet.
-![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa217b39d-9c4c-4b40-816d-67e1cc1ded8f_1512x1238.png)
-
-Click to create NFTs! - sign the transaction and congratulations! You just added a new NFT to your collection!
+Sign the transaction, and congratulations! You just added a new NFT to your collection! 🎉
